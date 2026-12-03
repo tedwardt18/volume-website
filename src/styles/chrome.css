@@ -44,8 +44,8 @@
 }
 
 .brand-word {
-  font-family: var(--font-display);
-  font-weight: 800;
+  font-family: 'Montserrat', var(--font-body);
+  font-weight: 300;
   font-size: 1.15rem;
   letter-spacing: 0.08em;
 }
@@ -55,7 +55,7 @@
   top: 0;
   z-index: 40;
   backdrop-filter: blur(16px);
-  background: rgba(7, 9, 8, 0.82);
+  background: rgba(9, 13, 14, 0.9);
   border-bottom: 1px solid var(--line);
 }
 
@@ -143,7 +143,7 @@
   position: fixed;
   inset: var(--nav-h) 0 0;
   z-index: 50;
-  background: #0a0d0b;
+  background: var(--paper);
   padding: 1.5rem;
   transform: translateY(-8px);
   opacity: 0;
@@ -187,7 +187,7 @@
 }
 
 .mobile-menu__link.is-active {
-  border-color: rgba(198, 240, 0, 0.35);
+  border-color: rgba(0, 214, 198, 0.35);
   box-shadow: inset 4px 0 0 var(--lime);
 }
 

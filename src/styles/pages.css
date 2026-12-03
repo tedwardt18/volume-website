@@ -12,9 +12,9 @@
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(115deg, rgba(7, 9, 8, 0.35) 0%, rgba(7, 9, 8, 0.82) 46%, rgba(7, 9, 8, 0.4) 100%),
-    radial-gradient(ellipse 70% 55% at 78% 42%, rgba(198, 240, 0, 0.14), transparent 60%),
-    linear-gradient(180deg, #101411 0%, #080a09 55%, #050705 100%);
+    linear-gradient(115deg, rgba(9, 13, 14, 0.35) 0%, rgba(9, 13, 14, 0.82) 46%, rgba(9, 13, 14, 0.4) 100%),
+    radial-gradient(ellipse 70% 55% at 78% 42%, rgba(0, 214, 198, 0.14), transparent 60%),
+    linear-gradient(180deg, var(--paper) 0%, var(--paper) 55%, var(--paper) 100%);
 }
 
 .home-hero__bg::after {
@@ -23,11 +23,11 @@
   inset: auto -10% -20% 35%;
   height: 70%;
   background:
-    radial-gradient(closest-side, rgba(198, 240, 0, 0.08), transparent 70%),
+    radial-gradient(closest-side, rgba(0, 214, 198, 0.08), transparent 70%),
     repeating-linear-gradient(
       -18deg,
       transparent 0 14px,
-      rgba(242, 244, 240, 0.035) 14px 15px
+      rgba(244, 247, 247, 0.035) 14px 15px
     );
   opacity: 0.85;
 }
@@ -140,7 +140,7 @@
   position: relative;
   overflow: hidden;
   padding: clamp(3.5rem, 7vw, 5rem) 0;
-  background: #0e1210;
+  background: var(--paper);
   color: var(--ink);
   border-block: 1px solid var(--line);
 }
@@ -150,7 +150,7 @@
   position: absolute;
   inset: auto -10% -40% 40%;
   height: 120%;
-  background: radial-gradient(closest-side, rgba(198, 240, 0, 0.2), transparent 70%);
+  background: radial-gradient(closest-side, rgba(0, 214, 198, 0.2), transparent 70%);
   pointer-events: none;
 }
 

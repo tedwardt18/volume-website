@@ -37,9 +37,9 @@
 .app-screen {
   height: 100%;
   padding: 2.1rem 0.9rem 1rem;
-  color: #edf2ec;
+  color: var(--ink);
   background:
-    radial-gradient(120% 60% at 50% -10%, rgba(198, 240, 0, 0.12), transparent 55%),
+    radial-gradient(120% 60% at 50% -10%, rgba(0, 214, 198, 0.12), transparent 55%),
     var(--app-bg);
   font-size: 0.78rem;
 }
@@ -52,7 +52,7 @@
 
 .app-screen__top span,
 .app-screen__top em {
-  color: rgba(237, 242, 236, 0.55);
+  color: rgba(244, 247, 247, 0.55);
   font-style: normal;
   font-size: 0.68rem;
   letter-spacing: 0.06em;
@@ -89,7 +89,7 @@
   padding: 0.18rem 0.45rem;
   border-radius: 999px;
   background: var(--lime);
-  color: #101418;
+  color: var(--black);
   font-size: 0.62rem;
   font-weight: 800;
 }
@@ -109,13 +109,13 @@
 }
 
 .app-sets > div.is-active {
-  background: rgba(198, 240, 0, 0.12);
-  outline: 1px solid rgba(198, 240, 0, 0.35);
+  background: rgba(0, 214, 198, 0.12);
+  outline: 1px solid rgba(0, 214, 198, 0.35);
 }
 
 .app-hint {
   margin-top: 0.55rem;
-  color: rgba(237, 242, 236, 0.58);
+  color: rgba(244, 247, 247, 0.58);
   line-height: 1.35;
 }
 
@@ -123,13 +123,13 @@
   padding: 0.95rem;
   margin-bottom: 0.75rem;
   border-radius: 16px;
-  background: linear-gradient(160deg, rgba(198, 240, 0, 0.16), rgba(23, 28, 25, 0.9));
-  border: 1px solid rgba(198, 240, 0, 0.22);
+  background: linear-gradient(160deg, rgba(0, 214, 198, 0.16), rgba(31, 37, 38, 0.9));
+  border: 1px solid rgba(0, 214, 198, 0.22);
 }
 
 .app-score span {
   display: block;
-  color: rgba(237, 242, 236, 0.62);
+  color: rgba(244, 247, 247, 0.62);
   margin-bottom: 0.25rem;
 }
 
@@ -142,7 +142,7 @@
 
 .app-score p {
   margin-top: 0.4rem;
-  color: rgba(237, 242, 236, 0.62);
+  color: rgba(244, 247, 247, 0.62);
 }
 
 .app-score--ring {
@@ -213,7 +213,7 @@
 }
 
 .app-macros span {
-  color: rgba(237, 242, 236, 0.55);
+  color: rgba(244, 247, 247, 0.55);
   font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
