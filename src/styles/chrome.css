@@ -264,3 +264,13 @@
     align-items: start;
   }
 }
+
+.brand-wordmark {
+  display: block;
+  height: 1.1rem;
+  width: auto;
+}
+
+.home-brand .brand-wordmark {
+  height: 1.6rem;
+}

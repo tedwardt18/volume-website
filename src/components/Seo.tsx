@@ -33,11 +33,11 @@ export function Seo({ title, description, path = '/' }: SeoProps) {
     setMeta('property', 'og:url', url)
     setMeta('property', 'og:type', 'website')
     setMeta('property', 'og:site_name', siteConfig.brand.name)
-    setMeta('property', 'og:image', `${siteConfig.domain}/og-image.svg`)
+    setMeta('property', 'og:image', `${siteConfig.domain}/og-image.png`)
     setMeta('name', 'twitter:card', 'summary_large_image')
     setMeta('name', 'twitter:title', fullTitle)
     setMeta('name', 'twitter:description', desc)
-    setMeta('name', 'twitter:image', `${siteConfig.domain}/og-image.svg`)
+    setMeta('name', 'twitter:image', `${siteConfig.domain}/og-image.png`)
 
     let canonical = document.head.querySelector('link[rel="canonical"]') as HTMLLinkElement | null
     if (!canonical) {
