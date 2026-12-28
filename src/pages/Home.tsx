@@ -57,6 +57,7 @@ export function Home() {
         <div className="container home-hero__grid">
           <div className="home-hero__copy fade-up">
             <p className="home-brand">
+              <img className="brand-mark-img" src="/logo-mark.png" alt="" />
               <img className="brand-wordmark" src="/logo-wordmark.png" alt={siteConfig.brand.name} />
             </p>
             <h1>{siteConfig.brand.tagline}</h1>
